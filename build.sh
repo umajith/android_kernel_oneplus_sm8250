@@ -1,7 +1,7 @@
 #!/bin/bash
 clear
 echo Cloning AnyKernel
-git clone git@github.com:provasishh/AnyKernel3.git --depth=1 anykernel
+git clone git@github.com:provasish/AnyKernel3.git --depth=1 anykernel
 
 echo Cloning TC
 git clone https://gitlab.com/provasishh/clang-20.git tc
